@@ -10,6 +10,7 @@ concurrency:
 
 jobs:
   build_and_push:
+    # Build and push Docker images for multiple container services
     strategy:
       matrix:
         image: [display, video, ngrok, nginx, nginx-debug]
